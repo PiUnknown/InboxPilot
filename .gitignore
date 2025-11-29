@@ -1,0 +1,17 @@
+# Secrets
+.env
+credentials.json
+token.json
+
+# Environment
+.venv/
+env/
+venv/
+
+# Cache
+__pycache__/
+*.pyc
+
+# Editors
+.vscode/
+.idea/

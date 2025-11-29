@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+openai
+google-api-python-client
+google-auth-oauthlib
+redis
+requests
+pytest
+google-generativeai
